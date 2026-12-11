@@ -10,6 +10,8 @@ import (
 	"strings"
 	"sync"
 	"time"
+
+	"github.com/simoouahbiGHALINOA/eco-legal-command-center/internal/platform"
 )
 
 var (
@@ -199,7 +201,7 @@ func (s *Service) Handler() http.Handler {
 	mux.HandleFunc("GET /api/v1/dashboard", func(w http.ResponseWriter, _ *http.Request) {
 		writeJSON(w, http.StatusOK, s.Dashboard())
 	})
-	return mux
+	return platform.Wrap(mux, "eco-legal-command-center")
 }
 
 func decodeJSON(w http.ResponseWriter, r *http.Request, destination any) error {
