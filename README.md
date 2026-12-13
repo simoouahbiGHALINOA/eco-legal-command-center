@@ -75,13 +75,13 @@ for related projects and shared tooling.
 </div>
 
 <!-- ECO-SYS PROFILE START -->
-## ⚖️ 📜 🎛️ 📊 🧰 🍋 🦓 Legal Command Center
+## ⚖️ Legal Command Center
 
-**About:** Go legal operations command center for matter intake, filing deadline triage, risk review, and team workload.
+**About 📜:** Go legal operations command center for matter intake, filing 🎛️ deadline triage, risk review, and team workload. | ECO-SYS
 
-🔗 **Website:** [https://simoouahbighalinoa.github.io/eco-legal-command-center/](https://simoouahbighalinoa.github.io/eco-legal-command-center/)
+📊 **Website:** [https://simoouahbighalinoa.github.io/eco-legal-command-center/](https://simoouahbighalinoa.github.io/eco-legal-command-center/)
 
-💻 **Contribute:** Developers, researchers, educators, and community members are invited to explore, share feedback, improve documentation, and propose practical changes through issues and pull requests.
+**Contribute 🧰:** Developers, researchers, educators, and community members are invited to explore, share feedback, improve documentation, and propose practical changes through issues and pull requests. 🍋
 
-✨ **Guiding values:** Open collaboration | clear documentation | reliable, useful software.
+🦓 **Guiding values:** Open collaboration | clear documentation | reliable, useful software.
 <!-- ECO-SYS PROFILE END -->
