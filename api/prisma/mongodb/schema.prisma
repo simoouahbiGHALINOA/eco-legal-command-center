@@ -41,3 +41,19 @@ model ProtectedUserSession {
   @@index([expiresAt])
   @@map("protected_user_sessions")
 }
+
+model EcosysLegalCommandCenterCommandRecord {
+  id                 String   @id @default(auto()) @map("_id") @db.ObjectId
+  ecosystemProjectId String
+  commandKey          String
+  targetKey           String
+  commandType         String
+  status              String
+  parameters          Json?
+  requestedAt         DateTime
+  completedAt         DateTime?
+  createdAt          DateTime @default(now())
+
+  @@index([ecosystemProjectId, status, requestedAt])
+  @@map("eco_legal_command_center_commandrecords")
+}
